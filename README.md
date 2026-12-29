@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=220&section=header&text=Muhammad%20Saud&fontSize=55&fontColor=ffffff&fontAlignY=38&desc=AI%20Agent%20Builder%20%7C%20Founder%20of%20LogicStack&descAlignY=58&descSize=18&animation=fadeIn" width="100%" alt="Muhammad Saud banner" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=220&section=header&text=Muhammad%20Saud&fontSize=55&fontColor=ffffff&fontAlignY=38&desc=AI%20Engineer%20%7C%20Founder%20of%20LogicStack&descAlignY=58&descSize=18&animation=fadeIn" width="100%" alt="Muhammad Saud banner" />
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=2C9CDB&center=true&vCenter=true&width=650&lines=Building+AI+agents+that+solve+real+problems;Python+%7C+LangChain+%7C+LangGraph+%7C+RAG;Founder+of+LogicStack" alt="Typing introduction" />
 
@@ -19,7 +19,7 @@
 <tr>
 <td width="55%" valign="top">
 
-- 🤖 **AI Agent Builder** focused on practical, production-minded AI systems
+- 🤖 **AI Engineer** focused on practical, production-minded AI systems
 - 🏢 **Founder of [LogicStack](https://logicstack.org)**
 - 🧠 Working with **Python, LangChain, LangGraph, and RAG**
 - 🛠️ Building **LogicStack**, **SettlePost**, and **HeartCare**
@@ -31,7 +31,7 @@
 
 ```python
 class MuhammadSaud:
-    role = "AI Agent Builder"
+    role = "AI Engineer"
     company = "LogicStack (Founder)"
     stack = [
         "Python",
