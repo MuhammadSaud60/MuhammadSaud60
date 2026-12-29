@@ -101,8 +101,8 @@ A current project focused on care-oriented technology — more details coming so
 
 <div align="center">
 
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=MuhammadSaud60&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="Muhammad Saud GitHub stats" />
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MuhammadSaud60&layout=compact&theme=tokyonight&hide_border=true" alt="Most used languages" />
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=MuhammadSaud60&theme=tokyo-night&hide_border=true" width="100%" alt="Muhammad Saud contribution graph" />
+
 
 <img src="https://streak-stats.demolab.com/?user=MuhammadSaud60&theme=tokyonight&hide_border=true" alt="GitHub streak" />
 
